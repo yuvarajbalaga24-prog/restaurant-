@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wood-Fired Mains — Aurelia Kitchen &amp; Hearth</title>
+  <meta name="description" content="Explore Aurelia's wood-fired main courses: crispy-skin sea bass, 35-day dry-aged ribeye, truffle mushroom tagliatelle, and hearth chicken.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="mains" data-category="mains" data-hero-header="true">
+  <div id="site-header-mount"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="page-hero-media">
+        <img src="images/cat-mains.jpg" alt="Pan-seared Mediterranean sea bass over saffron fennel purée">
+      </div>
+      <div class="page-hero-scrim"></div>
+      <div class="container">
+        <div class="page-hero-inner">
+          <div class="page-hero-copy">
+            <nav class="breadcrumbs" aria-label="Breadcrumb">
+              <a href="index.html">Home</a>
+              <span>/</span>
+              <span>Mains</span>
+            </nav>
+            <h1>Wood-Fired <em>Mains</em></h1>
+            <p>Line-caught coastal seafood, pasture-raised cuts seared over white oak embers, and silky hand-rolled heirloom pastas.</p>
+          </div>
+          <div class="page-hero-stat">
+            <span>Signature Plates</span>
+            <span style="opacity:0.4;">|</span>
+            <strong id="category-results-count">6 selections</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div id="category-strip-mount"></div>
+
+    <section class="section">
+      <div class="container">
+        <div class="menu-toolbar">
+          <div class="filter-group" id="category-filters" role="group" aria-label="Filter main courses"></div>
+          <div class="menu-search-sort">
+            <div class="search-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              <input type="search" id="menu-search" class="search-input" placeholder="Search mains..." aria-label="Search main courses">
+            </div>
+            <select id="menu-sort" class="sort-select" aria-label="Sort main courses">
+              <option value="featured">Sort: Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="dish-grid" id="category-dish-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section-soft">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Next Chapter</span>
+            <h2 class="section-title" style="margin-top:10px;">Continue through the <em>menu</em></h2>
+          </div>
+        </div>
+        <div class="category-grid" id="next-category-mount"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+  <script src="js/menu-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

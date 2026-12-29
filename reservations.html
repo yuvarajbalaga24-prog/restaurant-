@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reserve a Table — Aurelia Kitchen &amp; Hearth</title>
+  <meta name="description" content="Book your table at Aurelia Kitchen & Hearth. Choose between the main dining room, hearth counter, or olive garden terrace.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="reservations" data-hero-header="true">
+  <div id="site-header-mount"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="page-hero-media">
+        <img src="images/hero-dining.jpg" alt="Sunlit dining tables set for evening service at Aurelia">
+      </div>
+      <div class="page-hero-scrim"></div>
+      <div class="container">
+        <div class="page-hero-inner">
+          <div class="page-hero-copy">
+            <nav class="breadcrumbs" aria-label="Breadcrumb">
+              <a href="index.html">Home</a>
+              <span>/</span>
+              <span>Reservations</span>
+            </nav>
+            <h1>Reserve a <em>Table</em></h1>
+            <p>Join us for unhurried dinners, weekend lunches, or private celebrations seated around our oak-fired hearth.</p>
+          </div>
+          <div class="page-hero-stat">
+            <span>Walk-Ins Welcome</span>
+            <span style="opacity:0.4;">|</span>
+            <strong>Bar &amp; Terrace</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="reservation-layout">
+          <div class="form-card reveal">
+            <span class="eyebrow">Instant Booking</span>
+            <h2 class="section-title" style="margin-top:10px;font-size:2.3rem;">Plan your <em>evening</em></h2>
+
+            <form id="reservation-form">
+              <div class="form-grid">
+                <div class="field">
+                  <label for="res-name">Full Name</label>
+                  <input type="text" id="res-name" name="name" placeholder="Elena Martinez" required>
+                </div>
+                <div class="field">
+                  <label for="res-email">Email Address</label>
+                  <input type="email" id="res-email" name="email" placeholder="elena@example.com" required>
+                </div>
+                <div class="field">
+                  <label for="res-date">Date</label>
+                  <input type="date" id="res-date" name="date" required>
+                </div>
+                <div class="field">
+                  <label for="res-guests">Party Size</label>
+                  <select id="res-guests" name="guests">
+                    <option value="2 guests">2 Guests</option>
+                    <option value="3 guests">3 Guests</option>
+                    <option value="4 guests" selected>4 Guests</option>
+                    <option value="5 guests">5 Guests</option>
+                    <option value="6 guests">6 Guests</option>
+                    <option value="8 guests">8 Guests (Large Table)</option>
+                  </select>
+                </div>
+
+                <div class="field full">
+                  <label>Preferred Time</label>
+                  <div class="time-slots" role="group" aria-label="Select seating time">
+                    <button type="button" class="time-slot" data-time="5:30 PM">5:30 PM</button>
+                    <button type="button" class="time-slot" data-time="6:00 PM">6:00 PM</button>
+                    <button type="button" class="time-slot" data-time="6:30 PM">6:30 PM</button>
+                    <button type="button" class="time-slot selected" data-time="7:00 PM">7:00 PM</button>
+                    <button type="button" class="time-slot" data-time="7:45 PM">7:45 PM</button>
+                    <button type="button" class="time-slot" data-time="8:30 PM">8:30 PM</button>
+                    <button type="button" class="time-slot" data-time="9:15 PM">9:15 PM</button>
+                  </div>
+                </div>
+
+                <div class="field full">
+                  <label>Seating Area</label>
+                  <div class="seating-options">
+                    <div class="seating-option">
+                      <input type="radio" id="seat-main" name="seating" value="Main Dining Room" checked>
+                      <label for="seat-main">
+                        <strong>Main Dining</strong>
+                        <span>Warm linen tables</span>
+                      </label>
+                    </div>
+                    <div class="seating-option">
+                      <input type="radio" id="seat-hearth" name="seating" value="Chef’s Hearth Counter">
+                      <label for="seat-hearth">
+                        <strong>Hearth Counter</strong>
+                        <span>Front-row fire view</span>
+                      </label>
+                    </div>
+                    <div class="seating-option">
+                      <input type="radio" id="seat-terrace" name="seating" value="Olive Terrace">
+                      <label for="seat-terrace">
+                        <strong>Olive Terrace</strong>
+                        <span>Open-air garden</span>
+                      </label>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="field full">
+                  <label for="res-notes">Dietary Notes or Occasion</label>
+                  <textarea id="res-notes" name="notes" placeholder="Anniversary, nut allergy, high chair request..."></textarea>
+                </div>
+
+                <div class="field full" style="margin-top:6px;">
+                  <button type="submit" class="btn btn-primary" style="width:100%;padding:15px 28px;">
+                    Confirm Reservation
+                    <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+
+          <aside class="info-stack">
+            <div class="info-card reveal reveal-delay-1">
+              <h3>Opening Hours</h3>
+              <ul class="hours-list">
+                <li><span>Monday</span><strong style="color:var(--ink-muted);">Closed</strong></li>
+                <li><span>Tue – Thu</span><strong>5:00 PM – 10:00 PM</strong></li>
+                <li><span>Friday</span><strong>12:00 PM – 11:00 PM</strong></li>
+                <li><span>Saturday</span><strong>12:00 PM – 11:00 PM</strong></li>
+                <li><span>Sunday</span><strong>12:00 PM – 9:30 PM</strong></li>
+              </ul>
+            </div>
+
+            <div class="info-card reveal reveal-delay-2" id="private-dining">
+              <h3>Private Dining Room</h3>
+              <p style="font-size:0.9rem;color:var(--ink-secondary);line-height:1.68;">
+                Hosting a gathering for 10 to 24 guests? Our candlelit cellar room offers custom family-style tasting menus and curated wine flights.
+              </p>
+              <p style="margin-top:12px;font-size:0.86rem;color:var(--accent);font-weight:600;">events@aureliakitchen.com</p>
+            </div>
+
+            <div class="info-card reveal reveal-delay-3">
+              <h3>Find Us</h3>
+              <p style="font-size:0.9rem;color:var(--ink-secondary);line-height:1.68;">
+                214 Olive Terrace, Arts District<br>
+                Complimentary valet from 5:30 PM nightly.<br>
+                <strong>+1 (555) 239-8840</strong>
+              </p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+  <script src="js/menu-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

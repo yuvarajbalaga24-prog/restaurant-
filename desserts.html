@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Artisanal Desserts — Aurelia Kitchen &amp; Hearth</title>
+  <meta name="description" content="Explore Aurelia's artisanal desserts: honey fig tart with pistachio gelato, smoked espresso mascarpone, pistachio affogato, and olive oil cake.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="desserts" data-category="desserts" data-hero-header="true">
+  <div id="site-header-mount"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="page-hero-media">
+        <img src="images/cat-desserts.jpg" alt="Roasted honey fig tart with pistachio gelato">
+      </div>
+      <div class="page-hero-scrim"></div>
+      <div class="container">
+        <div class="page-hero-inner">
+          <div class="page-hero-copy">
+            <nav class="breadcrumbs" aria-label="Breadcrumb">
+              <a href="index.html">Home</a>
+              <span>/</span>
+              <span>Desserts</span>
+            </nav>
+            <h1>Artisanal <em>Desserts</em></h1>
+            <p>Honey-roasted orchard fruits, house-churned gelato, citrus olive oil sponges, and espresso-soaked Italian classics.</p>
+          </div>
+          <div class="page-hero-stat">
+            <span>Sweet Finale</span>
+            <span style="opacity:0.4;">|</span>
+            <strong id="category-results-count">5 selections</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div id="category-strip-mount"></div>
+
+    <section class="section">
+      <div class="container">
+        <div class="menu-toolbar">
+          <div class="filter-group" id="category-filters" role="group" aria-label="Filter desserts"></div>
+          <div class="menu-search-sort">
+            <div class="search-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              <input type="search" id="menu-search" class="search-input" placeholder="Search desserts..." aria-label="Search desserts">
+            </div>
+            <select id="menu-sort" class="sort-select" aria-label="Sort desserts">
+              <option value="featured">Sort: Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="dish-grid" id="category-dish-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section-soft">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Next Chapter</span>
+            <h2 class="section-title" style="margin-top:10px;">Continue through the <em>menu</em></h2>
+          </div>
+        </div>
+        <div class="category-grid" id="next-category-mount"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+  <script src="js/menu-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
